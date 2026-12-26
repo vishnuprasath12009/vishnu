@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet Vishnu Prasath, a student, basketball enthusiast and aspiring Indian Army officer.">
+    <meta name="theme-color" content="#0b1425">
+    <title>VISHNU PRASATH.S | Personal Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="home">
+        <div class="header-inner wrap">
+            <a class="brand" href="#home" aria-label="Vishnu Prasath, home">VP<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#hobbies">Hobbies</a>
+                <a href="#aim">My aim</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero wrap" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="dot"></span> Personal portfolio</p>
+                <h1 id="hero-title">Vishnu<br>Prasath<span class="accent">.S</span></h1>
+                <p class="tagline">Student <span>·</span> Basketball enthusiast <span>·</span> Aspiring Army officer</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#about">Explore my story <span aria-hidden="true">↓</span></a>
+                    <a class="button secondary" href="https://www.instagram.com/_h4v0_x" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <div class="portrait-frame">
+                <img class="portrait" src="{{ url_for('static', filename='photo.jpg') }}" alt="Portrait of Vishnu Prasath" width="420" height="480">
+                <div class="portrait-caption"><span class="dot"></span> Vishnu Prasath</div>
+            </div>
+        </section>
+        <div class="content wrap">
+            <section class="section" id="about" aria-labelledby="about-title">
+                <p class="eyebrow section-label">01 / Background</p>
+                <h2 id="about-title">About me</h2>
+                <div class="cards">
+                    <article class="card wide">
+                        <h3>My story</h3>
+                        <p>I’m S. Vishnu Prasath, a Class 12 student from Tamil Nadu. I enjoy learning, staying active and developing the discipline to work toward my goals.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Family background</h3>
+                        <p>My supportive, hardworking family encourages me and helps me stay focused on my studies and ambitions.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Early life</h3>
+                        <p>I grew up in a village in Tamil Nadu, surrounded by relatives and close friends who have been a source of strength and happiness.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="section" id="hobbies" aria-labelledby="hobbies-title">
+                <p class="eyebrow section-label">02 / Interests</p>
+                <h2 id="hobbies-title">Hobbies</h2>
+                <article class="card feature-card">
+                    <div class="feature-icon" aria-hidden="true">🏀</div>
+                    <div><h3>Basketball</h3><p>Basketball is my favorite sport. It keeps me active and teaches me teamwork, focus and discipline.</p></div>
+                </article>
+            </section>
+            <section class="section" id="aim" aria-labelledby="aim-title">
+                <p class="eyebrow section-label">03 / Ambition</p>
+                <h2 id="aim-title">My aim</h2>
+                <article class="card aim-card">
+                    <h3>Serve as an Indian Army officer</h3>
+                    <p>My goal is to serve the nation as an officer in the Indian Army. I value discipline, courage and selfless service, and I aspire to lead by example.</p>
+                </article>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><span>Vishnu Prasath</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
